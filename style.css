@@ -1,0 +1,367 @@
+
+*{
+    margin:0;
+    padding:0;
+    text-decoration:none;
+}
+header{
+    background: linear-gradient(to right, rgba(23, 19, 36, 0.884),rgba(6, 4, 27, 0.61),rgb(0, 0, 0));
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+    background-size: cover;
+    height:58px;
+    
+}
+a{
+    display:inline-block;
+    color:rgb(255, 255, 255);
+    font-family: Arial, Helvetica, sans-serif;
+}
+ul a:hover{
+    text-decoration:none ;
+    transform:scale(1.1);
+  
+}
+
+li{
+    list-style:none;
+}
+.dishonored{
+     font-family: "Cinzel Decorative", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+ul{
+display:flex;
+justify-content: space-around;
+width:50%;
+font-size:30px;
+
+}
+main{
+background-color:rgb(63, 62, 62);
+}
+
+nav{
+    width:80%;
+}
+
+.odin{
+    background-image:url(fon.png);
+    background-size:cover;
+    border-radius: 1%;
+    background-size: contain;
+    
+}
+h1{
+font-size:40px;
+color:rgb(255, 255, 255)
+}
+h2{
+    font-size:50px;
+}
+.odin{
+color: white;
+font-size:27px;
+text-align:center;
+margin-left: 50px;
+margin-right: 50px;
+}
+.bebas-neue-regular{
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal; 
+}
+
+.cinzel-decorative-regular {
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.cinzel-decorative-bold {
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.cinzel-decorative-black {
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 900;
+  font-style: normal;
+}
+#scrollToTop {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 10px 15px;
+  font-size: 16px;
+  background-color: #333;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  display: none; /* скрыта по умолчанию */
+  z-index: 1000;
+}
+
+.knopka{
+
+width:90px;
+height:35px;
+font-size:15px;
+font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal; 
+  color:rgb(0, 0, 0);
+}
+
+.pustota{
+    margin-top: 80px;
+}
+.dva{
+    color: white;
+font-size:27px;
+text-align:center;
+margin-left:25%;
+margin-right:25%;
+}
+.tri{
+    color: white;
+font-size:27px;
+text-align:center;
+margin-left: 25%;
+margin-right:25%;
+}
+.pustota2{
+    height: 80px;
+}
+.video1{
+    margin:center;
+    display: block;
+    padding: 5%;
+    width: 850px;
+    border-radius: 15%;
+    height:500px;
+}
+.podval{
+    background-image: url(footerfon4.png);
+    text-align:center;
+    align-items:center;
+    background-size: cover;
+    color: white;
+
+}
+.foto{
+    width:40%;
+    height:50%;
+}
+.zagolovok5{
+font-size:50px;
+font-family:Arial, Helvetica, sans-serif
+
+}
+.knopka1{
+width:200px;
+height:55px;
+font-size: 20px;
+font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal; 
+  color:white;
+  opacity: 100%;
+background-color: rgba(9, 11, 12, 0.37);
+border-width: 2px;
+border-color:aliceblue;
+}
+.burger{
+    display: none;
+    width: 30px;
+    height: 22px;
+    flex-direction: column;
+    cursor: pointer;
+    justify-content: space-around;
+    position:absolute;
+    top:10px;
+
+}
+.burger span{
+    height: 2px;
+    background-color: white;
+  
+    
+}
+.burger.active span:nth-child(1){
+transform:rotate(45deg) translateY(8px);
+}
+.burger.active span:nth-child(2){
+    display:none;
+}
+.burger.active span:nth-child(3){
+    transform:rotate(-45deg) translateY(-8px);
+}
+
+
+
+#scrollToTop {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 10px 15px;
+  font-size: 16px;
+  background-color: #333;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  display: none; /* скрыта по умолчанию */
+  z-index: 1000;
+}
+.foto1{
+    border-radius: 3%;
+}
+.foto2{
+    border-radius: 3%;
+}
+.foto3{
+    border-radius: 3%;
+}
+
+@media(max-width: 768px){
+.pustota2{
+    height: 80px;
+}
+
+    .burger{
+    display:flex;
+    margin-right:2%;
+}
+ .foto1{
+    border-radius: 3%;
+}
+.foto2{
+    border-radius: 3%;
+}
+.foto3{
+    border-radius: 3%;
+}
+.zagolovok5{
+    font-size:23px;
+}
+    ul{
+    display:none;
+}
+ul.show{
+    display:flex;
+    flex-direction: column;
+    background-color:rgb(43, 42, 42);
+    justify-content: space-around;
+    position: absolute;
+    border-width: 2px;
+    border-color: white;
+    font-size:24px;
+    width: 200px;
+    text-align:center;
+    right:0;
+    top:0;
+}
+    .odin{
+    background-size:cover;
+    font-size:20px;
+}
+    .dva{
+    color: white;
+font-size:20px;
+text-align:center;
+margin-left: 50px;
+margin-right: 50px;
+}
+.tri{
+    color: white;
+font-size:20px;
+text-align:center;
+margin-left: 50px;
+margin-right: 50px;
+}
+.foto1{
+    width:600px;
+    height: 300px;
+}
+.foto2{
+    width:600px;
+    height: 300px;
+}
+.foto3{
+    width:600px;
+    height: 300px;
+}
+.video1{
+    width:600px;
+    height: 300px;
+}
+}
+
+@media(max-width: 548px){
+ .foto1{
+    border-radius: 3%;
+}
+.foto2{
+    border-radius: 3%;
+}
+.foto3{
+    border-radius: 3%;
+}
+ 
+    .burger span a{
+   color:rgb(0, 0, 0);
+}
+   .knopka{
+    display:none;
+    
+   }
+   .burger{
+    display:flex;
+   
+    
+}
+ 
+
+    .odin{
+    background-size:cover;
+    font-size:15px;
+ }
+   .dva{
+    font-size:17px;
+   }
+ .tri{
+    font-size:17px;
+ }
+ .zagolovok5{
+    font-size:25px;
+ }
+ .dishonored{
+    font-size:25px;
+ }
+ ul{
+    display:none;
+  }
+    .foto1{
+    width:300px;
+    height: 200px;
+    
+}
+   .foto2{
+    width:300px;
+    height: 200px;
+}
+  .foto3{
+    width:300px;
+    height: 200px;
+}
+.video1{
+    width:280px;
+    height: 200x;
+    
+}
+}
